@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sumaya Suimee · AI/ML Developer</title>
+<meta name="claude:search" content="Personal portfolio of Sumaya Suimee, a computer science student and software developer working on AI and machine learning. Visitors read about her computer vision, swarm robotics and recommendation projects with measured results, her skills, leadership experience and contact links. Clean editorial look with a crimson accent, similar to a developer résumé site.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#F3F5F6; --surface:#FFFFFF; --ink:#16181D; --muted:#566070; --line:#D6DBDF; --accent:#B8323E; --accent-ink:#FFFFFF;
+  --serif:"Fraunces",Georgia,"Times New Roman",serif; --sans:"Figtree",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  box-sizing:border-box; padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px); color-scheme:light;
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){--bg:#14161A;--surface:#1C1F25;--ink:#ECEFF2;--muted:#9BA3AF;--line:#2E333B;--accent:#E0626D;--accent-ink:#14161A;color-scheme:dark}
+}
+:root[data-theme="dark"]{--bg:#14161A;--surface:#1C1F25;--ink:#ECEFF2;--muted:#9BA3AF;--line:#2E333B;--accent:#E0626D;--accent-ink:#14161A;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*,*::before,*::after{box-sizing:inherit}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.6 var(--sans);-webkit-font-smoothing:antialiased}
+a{color:inherit}
+a:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 24px}
+nav{display:flex;justify-content:space-between;align-items:center;padding:24px 0}
+nav .mark{font:600 20px var(--serif);text-decoration:none}
+nav ul{display:flex;gap:24px;list-style:none;margin:0;padding:0}
+nav ul a{text-decoration:none;color:var(--muted);font-size:15px;font-weight:500}
+nav ul a:hover{color:var(--accent)}
+.hero{padding:72px 0 64px;border-bottom:1px solid var(--line)}
+h1{font:600 clamp(52px,10vw,116px)/.95 var(--serif);letter-spacing:-.03em;margin:0 0 28px}
+h1 span{color:var(--accent)}
+.lede{max-width:640px;font-size:clamp(19px,2.4vw,23px);line-height:1.5;margin:0 0 32px}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-block;padding:12px 22px;border-radius:999px;font-weight:600;font-size:15px;text-decoration:none;border:1.5px solid var(--ink)}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+.btn:hover{transform:translateY(-1px)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:0;margin-top:56px;border-top:1px solid var(--line)}
+.stat{padding:22px 24px 0 0}
+.stat b{display:block;font:600 clamp(36px,5vw,52px)/1 var(--serif);color:var(--accent)}
+.stat span{color:var(--muted);font-size:15px}
+section{padding:80px 0;border-bottom:1px solid var(--line)}
+h2{font:600 clamp(30px,4.4vw,44px)/1.1 var(--serif);letter-spacing:-.02em;margin:0 0 40px}
+.proj{display:grid;grid-template-columns:1fr minmax(180px,260px);gap:32px;padding:32px 0;border-top:1px solid var(--line)}
+.proj:first-of-type{border-top:0;padding-top:0}
+.proj h3{font:600 26px/1.2 var(--serif);margin:0 0 10px}
+.proj p{margin:0 0 14px;color:var(--muted);max-width:60ch}
+.tags{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin:0;padding:0}
+.tags li{font-size:13.5px;padding:4px 12px;border:1px solid var(--line);border-radius:999px;background:var(--surface)}
+.res{border-left:3px solid var(--accent);padding-left:20px;align-self:start}
+.res b{display:block;font:600 44px/1 var(--serif)}
+.res span{display:block;font-size:14px;color:var(--muted);margin-bottom:14px}
+.res span:last-child{margin-bottom:0}
+.skills{display:grid;gap:0}
+.skills div{display:grid;grid-template-columns:200px 1fr;gap:24px;padding:18px 0;border-top:1px solid var(--line)}
+.skills div:first-child{border-top:0;padding-top:0}
+.skills dt{font:600 19px var(--serif)}
+.skills dd{margin:0;color:var(--muted)}
+.tl{list-style:none;margin:0;padding:0 0 0 28px;border-left:2px solid var(--line)}
+.tl li{position:relative;padding-bottom:40px}
+.tl li:last-child{padding-bottom:0}
+.tl li::before{content:"";position:absolute;left:-36px;top:9px;width:14px;height:14px;border-radius:50%;background:var(--bg);border:3px solid var(--accent)}
+.tl time{color:var(--muted);font-size:15px}
+.tl h3{font:600 23px/1.25 var(--serif);margin:2px 0 2px}
+.tl .org{font-weight:500;margin:0 0 10px}
+.tl ul{margin:0;padding-left:20px;color:var(--muted)}
+.tl li li{padding:0 0 4px}
+.tl li li::before{display:none}
+.edu{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:24px}
+.edu div{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:24px}
+.edu h3{font:600 20px/1.3 var(--serif);margin:0 0 6px}
+.edu p{margin:0;color:var(--muted);font-size:15.5px}
+.contact{text-align:left;border-bottom:0}
+.contact a.big{display:block;font:600 clamp(26px,5vw,52px)/1.2 var(--serif);text-decoration:none;word-break:break-word;margin-bottom:24px}
+.contact a.big:hover{color:var(--accent)}
+.links{display:flex;flex-wrap:wrap;gap:12px}
+footer{padding:0 0 40px;color:var(--muted);font-size:14px}
+@media (max-width:720px){
+  nav ul{gap:16px}
+  .proj{grid-template-columns:1fr}
+  .skills div{grid-template-columns:1fr;gap:4px}
+  section{padding:56px 0}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn:hover{transform:none}}
+@media print{nav{display:none}section{break-inside:avoid}}
+
+body{background-image:radial-gradient(900px 500px at 85% -10%,color-mix(in srgb,var(--accent) 14%,transparent),transparent 70%)}
+.top{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 82%,transparent);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--line);padding-top:env(safe-area-inset-top,0px)}
+.top nav{padding:14px 0}
+.mark{display:inline-grid;place-items:center;width:40px;height:40px;border-radius:12px;background:var(--accent);color:var(--accent-ink)!important}
+.hero{display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:center;padding:72px 0 56px}
+.hero-main{min-width:0}
+.hero .stats{grid-column:1/-1}
+.badge{display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:500;padding:6px 14px;border:1px solid var(--line);border-radius:999px;background:var(--surface);margin-bottom:24px}
+.badge i{width:8px;height:8px;border-radius:50%;background:#2E9E6B;box-shadow:0 0 0 4px rgba(46,158,107,.2)}
+.role{font:400 clamp(20px,2.6vw,26px)/1.3 var(--serif);color:var(--muted);margin:-8px 0 20px}
+.viz{background:var(--surface);border:1px solid var(--line);border-radius:24px;padding:20px;box-shadow:0 24px 60px -30px rgba(0,0,0,.35)}
+.viz svg{display:block;width:100%;height:auto}
+.viz p{margin:12px 4px 0;font-size:14px;color:var(--muted)}
+.g{stroke:var(--line);stroke-width:1}
+.l{stroke:var(--accent);stroke-width:1.4;opacity:.45}
+.d{fill:var(--accent)}
+.ring{fill:none;stroke:var(--accent);stroke-width:1.5;transform-box:fill-box;transform-origin:center;animation:p 3.2s ease-out infinite}
+@keyframes p{from{transform:scale(.6);opacity:.8}to{transform:scale(2.4);opacity:0}}
+.proj{background:var(--surface);border:1px solid var(--line)!important;border-radius:20px;padding:32px!important;margin-bottom:20px}
+.proj:first-of-type{padding-top:32px!important}
+.proj .tags li{background:var(--bg)}
+.proj:hover{border-color:var(--accent)!important}
+.skills{grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px}
+.skills div{display:block;background:var(--surface);border:1px solid var(--line)!important;border-radius:16px;padding:22px!important}
+.skills dt{margin-bottom:12px}
+.skills dd{display:flex;flex-wrap:wrap;gap:8px}
+.skills dd span{font-size:14px;padding:4px 12px;border-radius:999px;background:var(--bg);border:1px solid var(--line);color:var(--ink)}
+.contact{background:var(--surface);border:1px solid var(--line);border-radius:28px;padding:56px 40px;margin:64px 0 32px}
+@media (max-width:860px){.hero{grid-template-columns:1fr}.viz{order:-1;max-width:420px}}
+@media (max-width:720px){.top nav ul{display:none}.contact{padding:36px 24px}.proj{padding:24px!important}}
+@media (prefers-reduced-motion:reduce){.ring{animation:none}}
+</style>
+</head>
+<body>
+<div class="top"><div class="wrap"><nav aria-label="Main">
+    <a class="mark" href="#top">SS</a>
+    <ul>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav></div></div>
+<div class="wrap">
+  <header class="hero" id="top">
+    <div class="hero-main">
+    <span class="badge"><i></i>Final-year CSE student, open to opportunities</span>
+    <h1>Sumaya<br><span>Suimee</span></h1>
+    <p class="role">AI/ML developer · Computer vision · Robotics</p>
+    <p class="lede">I build AI systems that see and decide, from waste-sorting models to flood-watching drone swarms. I also teach programming and lead teams.</p>
+    <div class="cta">
+      <a class="btn primary" href="#projects">See my projects</a>
+      <a class="btn" href="mailto:sumaya.suimee@gmail.com">Email me</a>
+      <a class="btn" href="https://github.com/Suimee" target="_blank" rel="noopener">GitHub</a>
+    </div>
+    </div>
+    <div class="viz" aria-hidden="true">
+      <svg viewBox="0 0 400 320">
+        <g class="g"><path d="M0 64H400M0 128H400M0 192H400M0 256H400M80 0V320M160 0V320M240 0V320M320 0V320"/></g>
+        <g class="l"><path d="M70 220L150 140L250 180L330 90M150 140L190 60L330 90M250 180L300 260M70 220L120 270L250 180" fill="none"/></g>
+        <g><circle class="ring" cx="150" cy="140" r="10"/><circle class="ring" style="animation-delay:1.1s" cx="250" cy="180" r="10"/><circle class="ring" style="animation-delay:2.1s" cx="330" cy="90" r="10"/></g>
+        <g class="d"><circle cx="70" cy="220" r="6"/><circle cx="150" cy="140" r="7"/><circle cx="190" cy="60" r="6"/><circle cx="250" cy="180" r="7"/><circle cx="330" cy="90" r="7"/><circle cx="300" cy="260" r="6"/><circle cx="120" cy="270" r="6"/></g>
+      </svg>
+      <p>Swarm coverage of a 200×200 m flood area, from the AquaSwarm project.</p>
+    </div>
+    <div class="stats">
+      <div class="stat"><b>96.8%</b><span>pseudo-label purity, open-world waste classifier</span></div>
+      <div class="stat"><b>94%</b><span>test accuracy, mood-based music recommender</span></div>
+      <div class="stat"><b>3×</b><span>faster flood coverage with the drone swarm</span></div>
+      <div class="stat"><b>60+</b><span>club members led at NSUCEC</span></div>
+    </div>
+  </header>
+
+  <section id="projects">
+    <h2>Projects</h2>
+
+    <article class="proj">
+      <div>
+        <h3>Open-World Waste Classification</h3>
+        <p>A vision system that spots waste it has never seen, groups new categories on its own, and keeps learning without forgetting old ones. Combines OpenCLIP, SigLIP, BLIP and HDBSCAN with prototype-based open-set recognition, uses knowledge distillation with exemplar replay, and is deployed through FastAPI.</p>
+        <ul class="tags"><li>Python</li><li>PyTorch</li><li>OpenCLIP</li><li>SigLIP</li><li>BLIP</li><li>HDBSCAN</li></ul>
+      </div>
+      <div class="res">
+        <b>0.969</b><span>unknown-detection AUROC</span>
+        <b>0.918</b><span>ARI across 48 experiments</span>
+      </div>
+    </article>
+
+    <article class="proj">
+      <div>
+        <h3>AquaSwarm: Swarm Robotics for Flood Surveillance</h3>
+        <p>A decentralized drone system for real-time aerial monitoring and flood mapping. Each drone runs a Raspberry Pi 5 with Pixhawk, GPS, camera, ultrasonic sensors and 4G LTE for sensing, navigation and communication, tested in swarm simulation.</p>
+        <ul class="tags"><li>Python</li><li>ROS</li><li>Gazebo</li><li>Raspberry Pi 5</li><li>Pixhawk</li><li>OpenCV</li><li>IoT</li></ul>
+      </div>
+      <div class="res">
+        <b>6 min</b><span>to cover a 200×200 m area, with 2% data loss</span>
+        <b>18 min</b><span>with fewer drones, and 12% data loss</span>
+      </div>
+    </article>
+
+    <article class="proj">
+      <div>
+        <h3>Mood-Based Music Recommendation</h3>
+        <p>A facial emotion recognition system that picks music to match how you feel. MediaPipe and OpenCV find facial features, and TensorFlow/Keras models (DaViT-Tiny, FastViT-T8, GhostNet100) classify the emotion. A web player offers Play/Pause and Next controls.</p>
+        <ul class="tags"><li>Python</li><li>TensorFlow/Keras</li><li>OpenCV</li><li>MediaPipe</li><li>Spotify API</li></ul>
+      </div>
+      <div class="res">
+        <b>94%</b><span>test accuracy</span>
+      </div>
+    </article>
+  </section>
+
+  <section id="skills">
+    <h2>Skills</h2>
+    <dl class="skills">
+      <div><dt>Languages</dt><dd><span>C/C++</span><span>Python</span><span>Java</span><span>JavaScript</span><span>SQL</span><span>PHP</span></dd></div>
+      <div><dt>AI and ML</dt><dd><span>Computer Vision</span><span>Multimodal AI</span><span>VLMs</span><span>LLMs</span><span>OpenCV</span><span>MediaPipe</span><span>OCR (Tesseract.js)</span></dd></div>
+      <div><dt>Web</dt><dd><span>HTML/CSS</span><span>Tailwind CSS</span><span>Bootstrap</span><span>Spring Boot</span><span>Django</span><span>Flask</span></dd></div>
+      <div><dt>Data and backend</dt><dd><span>MySQL</span><span>SQLite</span><span>Streamlit</span><span>Firebase</span></dd></div>
+      <div><dt>Tools</dt><dd><span>Git/GitHub</span><span>Vercel</span></dd></div>
+    </dl>
+  </section>
+
+  <section id="experience">
+    <h2>Experience</h2>
+    <ol class="tl">
+      <li>
+        <time>Jan 2025 – Dec 2025</time>
+        <h3>Campus Ambassador, Website Development</h3>
+        <p class="org">BDApps</p>
+        <ul><li>Represented BDApps on campus and shared its initiatives with students.</li><li>Supported website work and digital presentation activities.</li></ul>
+      </li>
+      <li>
+        <time>Jan 2024 – Present</time>
+        <h3>Sub-Executive</h3>
+        <p class="org">North South University Computer and Engineering Club (NSUCEC)</p>
+        <ul><li>Lead and coordinate 60+ members across university events, Techfest and Cybernauts.</li><li>Contribute to Planning &amp; Research, Hospitality and Public Relations.</li><li>Support event communication and coordination under tight deadlines.</li></ul>
+      </li>
+      <li>
+        <time>Member</time>
+        <h3>General Member</h3>
+        <p class="org">NSUAPC</p>
+        <ul><li>Took part in art and creative activities, building visual creativity and an eye for design.</li></ul>
+      </li>
+    </ol>
+  </section>
+
+  <section id="education">
+    <h2>Education</h2>
+    <div class="edu">
+      <div><h3>North South University</h3><p>BS in Computer Science &amp; Engineering<br>CGPA 3.38 / 4.00<br>Jan 2022 – Sept 2026</p></div>
+      <div><h3>Ideal School and College</h3><p>HSC, GPA 5.00<br>Jul 2018 – Feb 2020</p></div>
+      <div><h3>Ideal School and College</h3><p>SSC, GPA 5.00</p></div>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <h2>Let’s work together</h2>
+    <a class="big" href="mailto:sumaya.suimee@gmail.com">sumaya.suimee@gmail.com</a>
+    <div class="links">
+      <a class="btn" href="https://github.com/Suimee" target="_blank" rel="noopener">GitHub</a>
+      <a class="btn" href="https://linkedin.com/in/sumaya-suimee" target="_blank" rel="noopener">LinkedIn</a>
+    </div>
+  </section>
+
+  <footer>© Sumaya Suimee</footer>
+</div>
+</body>
+</html>
